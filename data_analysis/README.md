@@ -76,6 +76,9 @@ Columns were converted to appropriate string or integer data types.
 | `Peak Position`, `collaboration` | int64 |
 | `featured_artist` | list of strings |
 
+## 6. Save Data File
+Save the cleaned filie as a new data file under the data folder
+
 ---
 
 ## Data Cleaning & Handling  `2_feature_engineering.ipynb`
