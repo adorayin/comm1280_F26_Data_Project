@@ -1,0 +1,161 @@
+Date,Song,primary_artist,featured_artist,collaboration,Peak Position,Weeks in Charts,track_duration,tempo,album_type,explicit,lyrics,theme,artist_genres,artist_instagram_followers,label
+2010-02-24,I Can Transform Ya,Chris Brown,"['Lil Wayne', 'Swizz Beatz']",3,20,19,235,128,album,True,,partying,"['r&b', 'pop rap', 'dance pop']",140000000,Jive Records
+2010-03-24,Two Is Better Than One,Boys Like Girls,['Taylor Swift'],2,18,21,207,83,album,False,,romance,"['pop rock', 'emo']",300000,Columbia Records
+2010-03-31,Cryin' Like A Bitch!,Godsmack,[],1,74,3,230,140,album,True,,other,"['hard rock', 'post-grunge']",500000,Republic Records
+2010-05-12,Halfway There,Big Time Rush,[],1,93,1,191,150,album,False,,empowerment,"['boy band', 'pop']",5000000,Columbia Records
+2010-05-26,Lady Is A Tramp,Glee Cast,[],1,81,1,170,130,album,False,,empowerment,"['show tunes', 'pop']",1000000,Columbia Records
+2010-06-23,Not Myself Tonight,Christina Aguilera,[],1,23,8,188,125,album,False,,partying,"['pop', 'dance pop']",20000000,RCA Records
+2010-06-30,9 AM In Dallas,Drake,[],1,57,1,205,88,album,True,,money/status,"['hip hop', 'rap', 'canadian hip hop']",145000000,Cash Money Records
+2010-07-07,I'm Back,T.I.,[],1,44,15,241,84,album,True,,money/status,"['hip hop', 'southern hip hop', 'trap']",10000000,Atlantic Records
+2010-07-07,Talkin' 2 Myself,Eminem,['Kobe'],2,88,1,305,88,album,True,,empowerment,"['hip hop', 'rap']",30000000,Interscope Records
+2010-09-29,Hold You (Hold Yuh),Gyptian,[],1,77,15,215,98,album,False,,romance,"['reggae', 'dancehall']",500000,VP Records
+2011-02-09,I Like It,Enrique Iglesias,['Pitbull'],2,4,38,232,129,album,False,,partying,"['latin pop', 'pop']",25000000,Republic Records
+2011-02-09,Mama's Song,Carrie Underwood,[],1,56,19,233,72,album,False,,romance,"['country', 'country pop']",15000000,Arista Nashville
+2011-03-16,Wildflower,The JaneDear Girls,[],1,60,8,200,95,album,False,,empowerment,['country'],50000,Warner Music Nashville
+2011-03-23,Waiting For The End,Linkin Park,[],1,42,23,231,77,album,False,,loneliness/sadness,"['alternative metal', 'rock']",5000000,Warner Records
+2011-03-30,Who Are You When I'm Not Looking,Blake Shelton,[],1,46,20,210,90,album,False,,romance,"['country', 'contemporary country']",5000000,Warner Music Nashville
+2011-07-13,Afraid To Sleep,Vicci Martinez,[],1,78,1,200,80,single,False,,loneliness/sadness,"['pop', 'soul']",100000,Republic Records
+2011-11-16,All I Want For Christmas Is You (SuperFestive!),Justin Bieber,['Mariah Carey'],2,86,1,231,150,album,False,,romance,"['pop', 'canadian pop']",290000000,Island Records
+2011-11-23,Here For A Good Time,George Strait,[],1,46,20,195,125,album,False,,partying,"['country', 'classic country']",1000000,MCA Nashville
+2011-12-07,The Good Life,OneRepublic,[],1,8,35,243,98,album,False,,partying,"['pop rock', 'pop']",4000000,Interscope Records
+2012-02-22,5 O'Clock,T-Pain,"['Wiz Khalifa', 'Lily Allen']",3,10,20,247,95,album,True,,partying,"['r&b', 'pop rap', 'hip hop']",8000000,Jive Records
+2012-08-15,Brokenhearted,Karmin,[],1,16,22,190,120,single,False,,heartbreak,['pop'],200000,Epic Records
+2012-09-26,Oh Love,Green Day,[],1,97,4,313,150,album,False,,romance,"['punk rock', 'rock']",5000000,Reprise Records
+2012-10-03,Burn It Down,Linkin Park,[],1,30,23,226,110,album,False,,empowerment,"['alternative metal', 'rock']",5000000,Warner Records
+2012-12-05,Stars,Grace Potter & The Nocturnals,[],1,95,1,215,120,album,False,,empowerment,"['rock', 'blues rock']",100000,Hollywood Records
+2013-02-06,Too Close,Alex Clare,[],1,7,44,255,80,album,False,,heartbreak,"['pop', 'soul']",100000,Island Records
+2013-03-13,Guap,Big Sean,[],1,71,12,215,66,album,True,,money/status,"['hip hop', 'detroit hip hop']",15000000,Def Jam Recordings
+2013-03-20,As Your Friend,Afrojack,['Chris Brown'],2,88,3,193,128,album,False,,romance,"['edm', 'dutch house']",4000000,Island Records
+2013-04-03,The Only Way I Know,Jason Aldean,"['Luke Bryan', 'Eric Church']",3,40,20,233,125,album,False,,empowerment,"['country', 'contemporary country']",3000000,Broken Bow Records
+2013-04-17,Poetic Justice,Kendrick Lamar,['Drake'],2,26,24,300,90,album,True,,romance,"['hip hop', 'west coast hip hop']",20000000,Top Dawg Entertainment
+2013-04-24,Don't Rush,Kelly Clarkson,['Vince Gill'],2,87,3,232,75,album,False,,romance,"['pop', 'pop rock']",5000000,RCA Records
+2013-05-01,Fall Down,will.i.am,['Miley Cyrus'],2,58,1,225,128,album,False,,partying,"['hip hop', 'pop']",4000000,Interscope Records
+2013-07-24,22,Taylor Swift,[],1,20,20,232,104,album,False,,partying,"['pop', 'country pop']",280000000,Big Machine Records
+2013-08-21,Cruisin' For A Bruisin',Ross Lynch,"['Grace Phipps', 'Jason Evigan']",3,82,3,180,150,album,False,,partying,"['pop', 'teen pop']",5000000,Walt Disney Records
+2013-09-25,Atlas,Coldplay,[],1,69,2,238,76,single,False,,empowerment,"['pop rock', 'alternative rock']",10000000,Parlophone
+2013-10-09,Tuscan Leather,Drake,[],1,81,1,366,74,album,True,,money/status,"['hip hop', 'rap', 'canadian hip hop']",145000000,Cash Money Records
+2013-10-23,Love Somebody,Maroon 5,[],1,10,21,229,130,album,False,,romance,"['pop', 'pop rock']",20000000,Interscope Records
+2013-10-23,Hey Girl,Billy Currington,[],1,39,21,225,85,album,False,,romance,"['country', 'contemporary country']",500000,Mercury Nashville
+2013-11-20,All Kinds Of Kinds,Miranda Lambert,[],1,89,5,205,90,album,False,,empowerment,"['country', 'contemporary country']",4000000,RCA Nashville
+2013-11-27,Livin' On A Prayer,Bon Jovi,[],1,1,22,249,123,album,False,,empowerment,"['rock', 'hard rock']",2000000,Mercury Records
+2013-12-18,I. Crawl,Childish Gambino,[],1,86,1,260,90,album,True,,other,"['hip hop', 'funk', 'r&b']",5000000,Glassnote Records
+2014-02-05,We Were Us,Keith Urban,['Miranda Lambert'],2,26,20,229,76,album,False,,nostalgia,"['country', 'contemporary country']",3000000,Capitol Nashville
+2014-04-02,"""Hold On, We're Going Home""",Drake,['Majid Jordan'],2,4,33,227,100,album,False,,romance,"['hip hop', 'rap', 'canadian hip hop']",145000000,Cash Money Records
+2014-04-23,Take Me Home,Cash Cash,['Bebe Rexha'],2,57,13,214,128,album,False,,romance,"['edm', 'pop dance']",300000,Big Beat Records
+2014-06-11,Cop Car,Keith Urban,[],1,41,18,242,130,album,False,,other,"['country', 'contemporary country']",3000000,Capitol Nashville
+2014-09-03,Wasted,Tiesto,['Matthew Koma'],2,49,12,191,128,album,False,,partying,"['edm', 'big room']",6000000,Republic Records
+2014-09-03,Come With Me Now,KONGOS,[],1,31,21,213,95,album,False,,empowerment,"['rock', 'alternative rock']",200000,Epic Records
+2014-09-24,Seen It All,Jeezy,['Jay Z'],2,85,2,254,70,album,True,,money/status,"['hip hop', 'trap']",5000000,Def Jam Recordings
+2014-11-05,Hideaway,Kiesza,[],1,51,14,251,123,album,False,,empowerment,"['dance pop', 'pop']",300000,Island Records
+2015-01-21,Rather Be,Clean Bandit,['Jess Glynne'],2,10,31,228,121,album,False,,romance,"['dance pop', 'edm']",1000000,Atlantic Records
+2015-02-04,Blame,Calvin Harris,['John Newman'],2,19,20,212,128,album,False,,heartbreak,"['edm', 'dance pop']",10000000,Columbia Records
+2015-04-01,Institutionalized,Kendrick Lamar,"['Bilal', 'Anna Wise', 'Snoop Dogg']",4,99,1,291,85,album,True,,social issues,"['hip hop', 'west coast hip hop']",20000000,Top Dawg Entertainment
+2015-04-01,No Type,Rae Sremmurd,[],1,16,26,200,150,album,True,,partying,"['hip hop', 'trap']",5000000,Interscope Records
+2015-05-20,American Oxygen,Rihanna,[],1,78,4,204,90,single,False,,social issues,"['pop', 'r&b', 'barbadian pop']",150000000,Roc Nation
+2015-07-01,Sparks,Hilary Duff,[],1,93,1,193,120,album,False,,romance,"['pop', 'teen pop']",15000000,RCA Records
+2015-07-08,Dear Future Husband,Meghan Trainor,[],1,14,24,184,125,album,False,,romance,['pop'],7000000,Epic Records
+2015-08-05,Baby Be My Love Song,Easton Corbin,[],1,56,16,210,80,album,False,,romance,['country'],300000,Mercury Nashville
+2015-08-19,Crushin' It,Brad Paisley,[],1,66,15,205,130,album,False,,empowerment,"['country', 'contemporary country']",2000000,Arista Nashville
+2015-09-02,Fun,Pitbull,['Chris Brown'],2,40,15,199,124,album,False,,partying,"['latin hip hop', 'pop rap', 'dance pop']",14000000,RCA Records
+2015-09-23,Omen,Disclosure,['Sam Smith'],2,64,6,232,120,album,False,,loneliness/sadness,"['house', 'electronic', 'uk garage']",1000000,Island Records
+2015-10-28,Earned It (Fifty Shades Of Grey),The Weeknd,[],1,3,43,252,125,album,False,,romance,"['r&b', 'canadian contemporary r&b', 'pop']",40000000,Republic Records
+2015-11-25,Hold My Hand,Jess Glynne,[],1,86,6,220,79,album,False,,romance,"['pop', 'uk pop']",1000000,Atlantic Records
+2016-01-27,Under Pressure,Queen,['David Bowie'],2,29,16,248,114,album,False,,social issues,"['rock', 'classic rock', 'glam rock']",8000000,Hollywood Records
+2016-02-03,Come Get Her,Rae Sremmurd,[],1,56,19,191,143,album,True,,romance,"['hip hop', 'trap']",5000000,Interscope Records
+2016-02-10,Bottom Of The Bottle,Curren$y,"['August Alsina', 'Lil Wayne']",3,97,1,220,80,album,True,,substance use,"['hip hop', 'southern hip hop']",2000000,Jet Life Recordings
+2016-03-16,Perfect,One Direction,[],1,10,20,230,100,album,False,,romance,"['pop', 'boy band']",40000000,Columbia Records
+2016-04-13,Say It,Tory Lanez,[],1,23,24,237,115,album,True,,romance,"['r&b', 'hip hop', 'canadian hip hop']",10000000,Interscope Records
+2016-04-20,Hotline Bling,Drake,[],1,2,36,267,135,album,False,,heartbreak,"['hip hop', 'rap', 'canadian hip hop']",145000000,Young Money Entertainment
+2016-07-06,Humble And Kind,Tim McGraw,[],1,30,20,242,66,album,False,,empowerment,"['country', 'contemporary country']",3000000,Big Machine Records
+2016-10-26,"""Father Stretch My Hands, Pt. 1""",Kanye West,[],1,37,23,220,88,album,True,,empowerment,"['hip hop', 'rap']",20000000,Def Jam Recordings
+2016-12-21,Me And Your Mama,Childish Gambino,[],1,68,2,320,80,album,True,,romance,"['hip hop', 'funk', 'r&b']",5000000,Glassnote Records
+2017-02-15,Call Casting,Migos,[],1,62,1,224,130,album,True,,money/status,"['hip hop', 'trap']",10000000,Quality Control Music
+2017-02-22,HandClap,Fitz And The Tantrums,[],1,53,20,193,134,album,False,,partying,"['indie pop', 'neo soul']",300000,Elektra Records
+2017-06-07,At My Best,Machine Gun Kelly,['Hailee Steinfeld'],2,60,8,194,102,single,False,,empowerment,"['pop punk', 'hip hop', 'rap rock']",20000000,Interscope Records
+2017-07-26,Kill Jay Z,Jay-Z,[],1,55,1,238,88,album,True,,empowerment,"['hip hop', 'rap']",10000000,Roc Nation
+2017-08-02,24K Magic,Bruno Mars,[],1,4,41,226,107,album,False,,partying,"['pop', 'funk', 'r&b']",70000000,Atlantic Records
+2017-08-30,First Day Out,Tee Grizzley,[],1,48,20,200,130,album,True,,money/status,"['hip hop', 'detroit hip hop']",3000000,300 Entertainment
+2017-09-06,4:00 AM,2 Chainz,['Travis Scott'],2,55,12,230,85,album,True,,money/status,"['hip hop', 'trap']",7000000,Def Jam Recordings
+2017-09-20,Somebody Else Will,Justin Moore,[],1,59,13,205,86,album,False,,heartbreak,"['country', 'contemporary country']",500000,Valory Music Co.
+2017-09-27,Versace On The Floor,Bruno Mars,[],1,33,14,261,87,album,False,,romance,"['pop', 'funk', 'r&b']",70000000,Atlantic Records
+2017-11-01,Feels,Calvin Harris,"['Pharrell Williams', 'Katy Perry', 'Big Sean']",4,20,18,223,102,album,False,,romance,"['edm', 'dance pop']",10000000,Columbia Records
+2017-11-08,4 Da Gang,Future,[],1,92,1,200,140,album,True,,money/status,"['hip hop', 'trap']",17000000,Epic Records
+2017-12-27,Unforgettable,Thomas Rhett,[],1,47,20,213,86,album,False,,romance,"['country', 'country pop']",4000000,Valory Music Co.
+2018-04-11,Tempo,Chris Brown,[],1,88,4,210,100,album,True,,partying,"['r&b', 'pop rap', 'dance pop']",140000000,RCA Records
+2018-04-18,Tell Me You Love Me,Demi Lovato,[],1,53,20,230,90,album,False,,romance,"['pop', 'dance pop']",155000000,Hollywood Records
+2018-05-02,This Is Me,Keala Settle,['The Greatest Showman Ensemble'],2,58,14,237,80,album,False,,empowerment,"['show tunes', 'pop']",200000,Atlantic Records
+2018-05-23,Stir Fry,Migos,[],1,8,21,190,138,album,True,,money/status,"['hip hop', 'trap']",10000000,Quality Control Music
+2018-07-04,F**k Love,XXXTENTACION,['Trippie Redd'],2,28,21,156,80,album,True,,heartbreak,"['hip hop', 'emo rap']",20000000,Bad Vibes Forever
+2018-08-08,Don't Matter To Me,Drake,['Michael Jackson'],2,9,5,245,87,album,True,,heartbreak,"['hip hop', 'rap', 'canadian hip hop']",145000000,Young Money Entertainment
+2018-09-26,Mercy,Brett Young,[],1,29,20,213,90,album,False,,romance,"['country', 'contemporary country']",500000,Big Machine Records
+2018-11-21,Drew Barrymore,Bryce Vine,[],1,46,14,190,96,album,True,,romance,"['hip hop', 'pop rap']",500000,Interscope Records
+2018-12-05,Yes Indeed,Lil Baby,['Drake'],2,6,29,142,142,album,True,,money/status,"['hip hop', 'trap', 'atlanta hip hop']",20000000,Quality Control Music
+2019-02-20,Ruin My Life,Zara Larsson,[],1,76,7,190,120,album,False,,heartbreak,"['pop', 'swedish pop']",10000000,Epic Records
+2019-02-20,Talk To Me,Tory Lanez,['Rich The Kid'],2,43,16,200,100,album,True,,heartbreak,"['r&b', 'hip hop', 'canadian hip hop']",10000000,Interscope Records
+2019-03-06,Legacy,Offset,"['Travis Scott', '21 Savage']",3,49,1,200,140,album,True,,money/status,"['hip hop', 'trap']",10000000,Quality Control Music
+2019-06-05,Thotiana,Blueface,[],1,8,20,150,92,single,True,,partying,"['hip hop', 'west coast rap']",4000000,Cinematic Music Group
+2019-06-05,Don't Call Me Up,Mabel,[],1,66,10,190,120,album,False,,heartbreak,"['pop', 'r&b']",3000000,Polydor Records
+2019-07-31,Middle Child,J. Cole,[],1,4,27,234,90,album,True,,empowerment,"['hip hop', 'north carolina hip hop']",20000000,Dreamville Records
+2019-10-16,Southbound,Carrie Underwood,[],1,64,13,205,120,album,False,,empowerment,"['country', 'country pop']",15000000,Capitol Nashville
+2019-10-30,Otro Trago,Sech,"['Darell', 'Nicky Jam', 'Ozuna', 'Anuel AA']",5,34,20,200,96,album,False,,romance,"['reggaeton', 'latin pop']",8000000,Rimas Entertainment
+2019-10-30,Wish Wish,DJ Khaled,"['Cardi B', '21 Savage']",3,19,15,200,100,album,True,,money/status,"['hip hop', 'rap', 'pop rap']",30000000,Epic Records
+2019-11-13,Closed On Sunday,Kanye West,[],1,17,2,170,100,album,True,,empowerment,"['hip hop', 'rap']",20000000,Def Jam Recordings
+2019-11-20,Valentino,24kGoldn,[],1,92,1,150,150,single,True,,money/status,"['pop rap', 'hip hop']",3000000,Columbia Records
+2019-12-04,One Thing Right,Marshmello,['Kane Brown'],2,36,23,200,98,album,False,,romance,"['edm', 'pop dance']",28000000,Joytime Collective
+2020-01-08,Slow Dancing In The Dark,Joji,[],1,69,13,210,59,album,False,,loneliness/sadness,"['r&b', 'lo-fi', 'pop']",8000000,88rising
+2020-01-22,Nice To Meet Ya,Niall Horan,[],1,63,14,180,150,album,False,,romance,"['pop', 'irish pop']",35000000,Capitol Records
+2020-01-22,Eleven,Khalid,[],1,83,1,232,75,album,False,,romance,"['r&b', 'pop']",15000000,RCA Records
+2020-02-05,First Man,Camila Cabello,[],1,94,1,200,100,album,False,,heartbreak,"['pop', 'latin pop']",65000000,Epic Records
+2020-02-19,Hot,Young Thug,['Gunna'],2,11,26,200,140,album,True,,money/status,"['hip hop', 'trap', 'atlanta hip hop']",8000000,300 Entertainment
+2020-02-19,Even Though I'm Leaving,Luke Combs,[],1,11,24,200,142,album,False,,heartbreak,"['country', 'contemporary country']",4000000,River House Artists
+2020-03-25,Cardigan,Don Toliver,[],1,90,1,150,145,single,True,,money/status,"['hip hop', 'r&b', 'trap']",6000000,Atlantic Records
+2020-04-08,Make No Sense,YoungBoy Never Broke Again,[],1,57,20,190,140,album,True,,heartbreak,"['hip hop', 'trap']",10000000,Never Broke Again
+2020-07-01,I Hope You're Happy Now,Carly Pearce,['Lee Brice'],2,27,25,230,80,album,False,,heartbreak,"['country', 'contemporary country']",1000000,Big Machine Records
+2020-07-01,Everything I Wanted,Billie Eilish,[],1,8,33,245,120,album,False,,loneliness/sadness,"['pop', 'electropop']",120000000,Darkroom/Interscope
+2020-07-22,Beer Can't Fix,Thomas Rhett,['Jon Pardi'],2,36,18,200,100,album,False,,partying,"['country', 'country pop']",4000000,Valory Music Co.
+2020-08-26,Emotionally Scarred,Lil Baby,[],1,31,25,200,120,album,True,,money/status,"['hip hop', 'trap', 'atlanta hip hop']",20000000,Quality Control Music
+2020-09-16,Stuck With U,Ariana Grande,['Justin Bieber'],2,1,18,187,110,single,False,,romance,"['pop', 'dance pop']",375000000,Republic Records
+2020-09-23,One Night Standards,Ashley McBryde,[],1,76,15,200,110,album,False,,empowerment,"['country', 'contemporary country']",500000,Warner Music Nashville
+2020-10-21,If The World Was Ending,JP Saxe,['Julia Michaels'],2,27,29,200,120,album,False,,romance,"['pop', 'canadian pop']",1000000,Arista Records
+2020-11-04,Cardigan,Taylor Swift,[],1,1,14,239,130,album,False,,loneliness/sadness,"['pop', 'country pop']",280000000,Republic Records
+2020-11-11,Safety Net,Ariana Grande,['Ty Dolla $ign'],2,52,1,160,130,album,False,,romance,"['pop', 'dance pop']",375000000,Republic Records
+2021-01-13,Happy Anywhere,Blake Shelton,['Gwen Stefani'],2,32,22,200,120,album,False,,romance,"['country', 'contemporary country']",5000000,Warner Music Nashville
+2021-01-13,Watermelon Sugar,Harry Styles,[],1,1,39,174,95,album,False,,romance,"['pop', 'pop rock']",50000000,Columbia Records
+2021-01-20,B.S.,Jhene Aiko,['H.E.R.'],2,24,23,200,95,album,True,,heartbreak,"['r&b', 'alternative r&b']",8000000,Def Jam Recordings
+2021-02-24,Back To The Streets,Saweetie,['Jhene Aiko'],2,58,13,200,130,album,True,,money/status,"['hip hop', 'pop rap']",10000000,Warner Records
+2021-04-28,Cry Baby,Megan Thee Stallion,['DaBaby'],2,28,20,180,120,album,True,,empowerment,"['hip hop', 'rap', 'houston rap']",30000000,1501 Certified
+2021-06-23,Voice Of The Heroes,Lil Baby,['Lil Durk'],2,21,3,150,140,album,True,,money/status,"['hip hop', 'trap', 'atlanta hip hop']",20000000,Quality Control Music
+2021-06-23,Party Lyfe,Polo G,['DaBaby'],2,85,1,150,140,album,True,,partying,"['hip hop', 'chicago drill', 'rap']",6000000,Columbia Records
+2021-09-01,Beautiful Mistakes,Maroon 5,['Megan Thee Stallion'],2,13,25,227,100,single,False,,heartbreak,"['pop', 'pop rock']",20000000,Interscope Records
+2022-05-04,I Hate U,SZA,[],1,7,21,181,80,album,True,,heartbreak,"['r&b', 'pop']",15000000,Top Dawg Entertainment
+2022-07-06,MAMIII,Becky G,['Karol G'],2,15,20,200,100,single,False,,partying,"['latin pop', 'reggaeton']",30000000,Kemosabe Records
+2022-10-12,Efecto,Bad Bunny,[],1,34,22,200,110,album,True,,partying,"['reggaeton', 'latin trap', 'latin']",45000000,Rimas Entertainment
+2022-11-16,Staying Alive,DJ Khaled,"['Drake', 'Lil Baby']",3,5,14,200,130,album,True,,money/status,"['hip hop', 'rap', 'pop rap']",30000000,Epic Records
+2022-11-30,Die For You,Joji,[],1,53,3,200,90,album,False,,heartbreak,"['r&b', 'lo-fi', 'pop']",8000000,88rising
+2022-11-30,Question...?,Taylor Swift,[],1,7,5,230,105,album,False,,heartbreak,"['pop', 'country pop']",280000000,Republic Records
+2022-12-14,Wild Flower,RM,['Youjeen'],2,83,1,200,80,album,False,,loneliness/sadness,"['k-pop', 'hip hop']",70000000,Big Hit Music
+2023-01-11,Billie Eilish.,Armani White,[],1,58,14,150,110,single,True,,money/status,"['hip hop', 'pop rap']",1000000,Dying Breed
+2023-03-08,Split,Yeat,[],1,79,1,150,140,album,True,,money/status,"['hip hop', 'rage rap']",3000000,Twizzy Rich
+2023-04-19,What He Didn't Do,Carly Pearce,[],1,37,17,230,80,album,False,,heartbreak,"['country', 'contemporary country']",1000000,Big Machine Records
+2023-05-03,All Of The Girls You Loved Before,Taylor Swift,[],1,12,6,240,110,album,False,,nostalgia,"['pop', 'country pop']",280000000,Republic Records
+2023-05-17,Que Vuelvas,Carin Leon,['Grupo Frontera'],2,50,20,200,100,album,False,,romance,"['regional mexican', 'latin']",5000000,DEL Records
+2023-05-31,Unholy,Sam Smith,['Kim Petras'],2,1,35,156,100,single,False,,empowerment,"['pop', 'soul', 'uk pop']",14000000,Capitol Records
+2023-06-21,The Hillbillies,Baby Keem,['Kendrick Lamar'],2,93,1,200,130,album,True,,money/status,"['hip hop', 'west coast rap']",4000000,Columbia Records
+2023-07-05,Rodeo Dr,Gunna,[],1,42,2,200,140,album,True,,money/status,"['hip hop', 'trap']",10000000,YSL Records
+2023-07-19,Haunted (Taylor's Version),Taylor Swift,[],1,50,1,240,76,album,False,,heartbreak,"['pop', 'country pop']",280000000,Republic Records
+2023-08-16,Overdrive,Post Malone,[],1,47,3,200,100,album,True,,partying,"['pop rap', 'hip hop', 'pop']",25000000,Republic Records
+2023-09-13,Cupid,Fifty Fifty,[],1,17,25,120,120,single,False,,romance,['k-pop'],3000000,ATTRAKT
+2023-09-20,Holy Roller,Zach Bryan,['Sierra Ferrell'],2,37,3,200,100,album,False,,loneliness/sadness,"['country', 'folk', 'americana']",3000000,Warner Records
+2023-09-27,Love For A Thug,Rod Wave,[],1,56,1,170,140,album,True,,money/status,"['hip hop', 'melodic rap']",4000000,Alamo Records
+2023-10-11,Long Journey,Rod Wave,[],1,39,3,200,80,album,True,,loneliness/sadness,"['hip hop', 'melodic rap']",4000000,Alamo Records
+2023-11-08,Mr. Take Ya B*tch,Lil Mabu,['chriseanrock'],2,96,1,150,140,single,True,,money/status,"['hip hop', 'rap']",500000,Independent
+2024-03-27,True Story,Ariana Grande,[],1,30,2,200,130,album,False,,romance,"['pop', 'dance pop']",375000000,Republic Records
+2024-04-17,Trae The Truth In Ibiza,J. Cole,[],1,66,1,200,90,album,True,,money/status,"['hip hop', 'north carolina hip hop']",20000000,Dreamville Records
+2024-05-22,Wildflowers And Wild Horses,Lainey Wilson,[],1,48,16,200,110,album,False,,romance,"['country', 'contemporary country']",2000000,Broken Bow Records
+2024-06-19,But Daddy I Love Him,Taylor Swift,[],1,7,8,220,100,album,False,,heartbreak,"['pop', 'country pop']",280000000,Republic Records
+2024-07-03,Bandit,Don Toliver,[],1,38,18,200,140,album,True,,money/status,"['hip hop', 'r&b', 'trap']",6000000,Atlantic Records
+2024-10-30,Big Dawgs,Hanumankind,['Kalmi'],2,23,13,200,140,single,True,,money/status,"['hip hop', 'indian hip hop']",1000000,Def Jam Recordings
+2024-12-25,White Christmas (1947),Bing Crosby,"['Ken Darby Singers', 'John Scott Trotter', 'His Orchestra']",4,12,38,180,80,album,False,,nostalgia,"['pop', 'vocal jazz']",100000,Decca Records
+2024-12-25,Christmas (Baby Please Come Home),Darlene Love,[],1,15,25,170,100,album,False,,heartbreak,"['pop', 'soul']",100000,Philles Records
+2024-12-25,Please Come Home For Christmas,Eagles,[],1,18,16,175,110,album,False,,nostalgia,"['rock', 'soft rock', 'country rock']",1000000,Asylum Records
+2024-12-25,A Bar Song (Tipsy),Shaboozey,[],1,1,36,170,78,album,False,,partying,"['country', 'hip hop', 'country pop']",1000000,American Dogwood Records
