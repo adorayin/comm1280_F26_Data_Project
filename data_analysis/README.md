@@ -77,8 +77,36 @@ Columns were converted to appropriate string or integer data types.
 | `featured_artist` | list of strings |
 
 ## 6. Save Data File
-Save the cleaned filie as a new data file under the data folder
+Save the cleaned file as a new data file under the data folder
 
 ---
 
 ## Data Cleaning & Handling  `2_feature_engineering.ipynb`
+
+- **Input:** `data/final_data/hot100_final.csv` (output of the data cleaning notebook)
+- **Output:** `data/final_data/hot100_features.csv`
+
+| Step | What happens | Tool |
+|---|---|---|
+| 1 | Get the full lyrics for each song | Genius API |
+| 2 | Keep only songs whose lyrics are 90%+ English | `langdetect` Python module |
+| 3 | Add track features | Spotify API, OpenAI API |
+| 4 | Add artist features | Spotify API, OpenAI API |
+| 5 | Identify the main lyric theme, then run sanity checks (validation) | OpenAI API |
+| 6 | Identify the record label at the time of release | OpenAI API |
+| 7 | Save the final dataset | pandas |
+
+### New columns
+| Column | Data type | Description | Source |
+|---|---|---|---|
+| `lyrics` | string | Full song lyrics | Genius |
+| `track_duration` | integer | Song length in seconds | Spotify |
+| `album_type` | string | Whether the song came out as a `single`, an `album`, or a `compilation` | Spotify |
+| `explicit` | boolean | Whether the song is flagged explicit | Spotify |
+| `tempo` | integer | Estimated beats per minute | OpenAI |
+| `theme` | string | Main lyric theme: heartbreak, romance, partying, etc. | OpenAI |
+| `artist_genres` | list of strings | Spotify genre tags (e.g. pop, hip hop, country) | Spotify |
+| `artist_instagram_followers` | integer | Estimated follower count of the artist's main Instagram account | OpenAI |
+| `label` | string | Record label when the song was released, `independent`, or `unknown` | OpenAI |
+ 
+---
