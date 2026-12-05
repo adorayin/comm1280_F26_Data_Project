@@ -57,12 +57,13 @@ Full song lyrics from Genius, used to identify each song's main theme with the O
 ---
  
 ## Data Preparation
- 
-1. Collapse the weekly data to one row per song
-2. Keep songs from 2010 to 2026
+
+1. Keep songs from 2010 to 2026
+2. Collapse the weekly data to one row per song
 3. Standardize names and separate primary and featured artists
-4. Keep English-language songs only (90%+ English lyrics)
-5. Add track, artist, and lyric features
+4. Add lyrics from Genius
+5. Keep English-language songs only (90%+ English lyrics)
+6. Add track and artist features
 
 ---
  
@@ -84,8 +85,7 @@ Full song lyrics from Genius, used to identify each song's main theme with the O
 - Run regressions of weeks on chart against each variable to find the best predictors
 - Compare feature groups (track, artist, lyric theme) to see whether theme adds predictive power
 - Compare predictors across eras
-- Profile the longest-charting songs and compare them to the rest
-- Build visualizations that tell the story of our findings
+- Build visualizations that tell the story of my findings
 
 ---
  
