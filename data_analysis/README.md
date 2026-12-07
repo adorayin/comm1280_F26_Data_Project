@@ -35,7 +35,7 @@ This document describes how the raw Billboard Hot 100 data (`hot100_original.csv
 | 6 | Identify the record label at the time of release | OpenAI API |
 | 7 | Save the final dataset | pandas |
 
-### New columns
+### New Dataset Columns
 | Column | Data type | Description | Source |
 |---|---|---|---|
 | `lyrics` | string | Full song lyrics | Genius |
