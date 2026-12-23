@@ -91,6 +91,6 @@ Full song lyrics from Genius, used to identify each song's main theme with the O
  
 ## Limitations
  
-- Only songs that charted are included, so I study how long hits last, not hit versus flop.
-- Artist followers are a current snapshot, so a hit may have inflated them.
+- Only songs that actually charted are included, so what is studied is *how long hits last*, not whether a song will be a hit or a complete flop.
+- Artist followers are a current snapshot of an artist's popularity (rather than what it was when a given track was released), so a hit may have inflated the follower count since release.
 - Theme labels come from an AI model and may not always match human judgment.
