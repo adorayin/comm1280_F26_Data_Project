@@ -20,7 +20,7 @@ This document describes how the raw Billboard Hot 100 data (`hot100_original.csv
 
 ---
 
-## Data Cleaning & Handling  `2_feature_engineering.ipynb`
+## Feature Engineering  `2_feature_engineering.ipynb`
 
 - **Input:** `data/final_data/hot100_final.csv` (output of the data cleaning notebook)
 - **Output:** `data/final_data/hot100_features.csv`
@@ -32,8 +32,7 @@ This document describes how the raw Billboard Hot 100 data (`hot100_original.csv
 | 3 | Add track features | Spotify API, OpenAI API |
 | 4 | Add artist features | Spotify API, OpenAI API |
 | 5 | Identify the main lyric theme, then run sanity checks (validation) | OpenAI API |
-| 6 | Identify the record label at the time of release | OpenAI API |
-| 7 | Save the final dataset | pandas |
+| 6 | Save the final dataset | pandas |
 
 ### New Dataset Columns
 | Column | Data type | Description | Source |
@@ -47,5 +46,27 @@ This document describes how the raw Billboard Hot 100 data (`hot100_original.csv
 | `artist_genres` | list of strings | Spotify genre tags (e.g. pop, hip hop, country) | Spotify |
 | `artist_instagram_followers` | integer | Estimated follower count of the artist's main Instagram account | OpenAI |
 | `label` | string | Record label when the song was released, `independent`, or `unknown` | OpenAI |
- 
+
+### APIs Used
+
+| API | Used for | Documentation |
+|---|---|---|
+| Spotify Web API | Track duration, explicit flag, album type, release date, artist genres | https://developer.spotify.com/documentation/web-api |
+| Genius API | Finding songs and their lyrics pages | https://docs.genius.com/ |
+| OpenAI API | Lyric themes, tempo, Instagram followers, record labels | Notebook used in class |
+
+### Python Modules Used
+
+| Module | Used for | Documentation |
+|---|---|---|
+| `spotipy` | Python wrapper for the Spotify Web API | https://spotipy.readthedocs.io/ |
+| `lyricsgenius` | Python wrapper for the Genius API (fetches lyrics) | https://lyricsgenius.readthedocs.io/ |
+| `langdetect` | Detecting the language of lyrics | https://pypi.org/project/langdetect/ |
+| `rapidfuzz` | Fuzzy matching song and artist names between sources | https://rapidfuzz.github.io/RapidFuzz/ |
+| `openai` | Official OpenAI Python library | https://github.com/openai/openai-python |
+| `pandas` | Loading, joining, and saving the data | https://pandas.pydata.org/docs/ |
+| `tqdm` | Progress bars for the long-running loops | https://tqdm.github.io/ |
+
 ---
+
+## Data Analysis & Exploration  `3_data_exploration.ipynb`
