@@ -27,24 +27,24 @@ This document describes how the raw Billboard Hot 100 data (`hot100_original.csv
 
 | Step | What happens | Tool |
 |---|---|---|
-| 1 | Get the full lyrics for each song | Genius API |
+| 1 | Get the full lyrics for each song (`lyrics`) | Genius API |
 | 2 | Keep only songs whose lyrics are English | `langdetect` Python module |
-| 3 | Add track features | Spotify API, OpenAI API |
-| 4 | Add artist features | Spotify API, OpenAI API |
-| 5 | Identify the main lyric theme, then run sanity checks (validation) | OpenAI API |
+| 3 | Add **track** features (`track_duration`, `album_type`, `explicit`, `tempo`) | Spotify API, OpenAI API |
+| 4 | Add **artist** features (`artist_genres`, `artist_instagram_followers`, `label`)  | Spotify API, OpenAI API |
+| 5 | Identify the main lyric theme (additional **track** feature `theme`) + validate | OpenAI API |
 
 ### New Dataset Columns
-| Column | Data type | Description | Source |
-|---|---|---|---|
-| `lyrics` | string | Full song lyrics | Genius |
-| `track_duration` | integer | Song length in seconds | Spotify |
-| `album_type` | string | Whether the song came out as a `single`, an `album`, or a `compilation` | Spotify |
-| `explicit` | boolean | Whether the song is flagged explicit | Spotify |
-| `tempo` | integer | Estimated beats per minute | OpenAI |
-| `theme` | string | Main lyric theme: heartbreak, romance, partying, etc. | OpenAI |
-| `artist_genres` | list of strings | Spotify genre tags (e.g. pop, hip hop, country) | Spotify |
-| `artist_instagram_followers` | integer | Estimated follower count of the artist's main Instagram account | OpenAI |
-| `label` | string | Record label when the song was released, `independent`, or `unknown` | OpenAI |
+| Feature type | Column | Data type | Description | Source |
+|--|---|---|---|---|
+| Track | `lyrics` | string | Full song lyrics | Genius |
+| Track | `track_duration` | integer | Song length in seconds | Spotify |
+| Track | `album_type` | string | Whether the song came out as a `single`, an `album`, or a `compilation` | Spotify |
+| Track | `explicit` | boolean | Whether the song is flagged explicit | Spotify |
+| Track | `tempo` | integer | Estimated beats per minute | OpenAI |
+| Track | `theme` | string | Main lyric theme: heartbreak, romance, partying, etc. | OpenAI |
+| Artist | `artist_genres` | list of strings | Spotify genre tags (e.g. pop, hip hop, country) | Spotify |
+| Artist | `artist_instagram_followers` | integer | Estimated follower count of the artist's main Instagram account | OpenAI |
+| Artist | `label` | string | Record label when the song was released, `independent`, or `unknown` | OpenAI |
 
 ### APIs Used
 
@@ -60,9 +60,9 @@ This document describes how the raw Billboard Hot 100 data (`hot100_original.csv
 |---|---|---|
 | `spotipy` | Python wrapper for the Spotify Web API | https://spotipy.readthedocs.io/ |
 | `lyricsgenius` | Python wrapper for the Genius API (fetches lyrics) | https://lyricsgenius.readthedocs.io/ |
+| `openai` | Official OpenAI Python library | https://github.com/openai/openai-python |
 | `langdetect` | Detecting the language of lyrics | https://pypi.org/project/langdetect/ |
 | `rapidfuzz` | Fuzzy matching song and artist names between sources | https://rapidfuzz.github.io/RapidFuzz/ |
-| `openai` | Official OpenAI Python library | https://github.com/openai/openai-python |
 | `pandas` | Loading, joining, and saving the data | https://pandas.pydata.org/docs/ |
 | `tqdm` | Progress bars for the long-running loops | https://tqdm.github.io/ |
 
