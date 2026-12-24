@@ -32,7 +32,6 @@ This document describes how the raw Billboard Hot 100 data (`hot100_original.csv
 | 3 | Add track features | Spotify API, OpenAI API |
 | 4 | Add artist features | Spotify API, OpenAI API |
 | 5 | Identify the main lyric theme, then run sanity checks (validation) | OpenAI API |
-| 6 | Save the final dataset | pandas |
 
 ### New Dataset Columns
 | Column | Data type | Description | Source |
