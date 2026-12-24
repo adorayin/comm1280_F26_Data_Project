@@ -28,7 +28,7 @@ This document describes how the raw Billboard Hot 100 data (`hot100_original.csv
 | Step | What happens | Tool |
 |---|---|---|
 | 1 | Get the full lyrics for each song | Genius API |
-| 2 | Keep only songs whose lyrics are 90%+ English | `langdetect` Python module |
+| 2 | Keep only songs whose lyrics are English | `langdetect` Python module |
 | 3 | Add track features | Spotify API, OpenAI API |
 | 4 | Add artist features | Spotify API, OpenAI API |
 | 5 | Identify the main lyric theme, then run sanity checks (validation) | OpenAI API |
