@@ -1,12 +1,10 @@
 ## Data files for COMM1280 Final Data Project
 
-* This folder should contain the data files you have used in your analysis
-
-
-* You should update this README file to list and describe the files.
-
-
-* You can also create additional sub-folders to better organize your data.
-    * For example, you could have a folder called `raw` or `orig` to contain the original data files you downloaded and then a folder called `final` or `clean` that contains versions of these data sheets that you have worked with to clean up missing data, to subset or merge etc.
-    
+| Folder | Contents | Made by |
+|---|---|---|
+| `raw_data/` | `hot100_original.csv` | Downloaded from Kaggle |
+| `final_data/` | `hot100_final.csv` | `1_data_handling.ipynb`, then `2_feature_engineering.ipynb` |
+| `cache/` | JSON files of API results (Genius lyrics, Spotify tracks, and OpenAI answers), so re-runs reuse earlier answers instead of calling the APIs again | `2_feature_engineering.ipynb` |
+| `figures/` | 16 charts from the data exploration | `3_data_exploration.ipynb` |
+| `photos/` | Photos used in the data story (many of these were created by myself on Canva) | Added manually |
     
