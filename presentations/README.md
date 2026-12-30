@@ -12,7 +12,7 @@
 
 ## 2. Final Presentation
 
-- Showed the finished data handling (from `1_data_handling.ipynb): the 356K-row weekly file reduced to about 8K songs, with artist names standardized and collaborations identified (band names that contain separators were protected)
+- Showed the finished data handling (from `1_data_handling.ipynb`): the 356K-row weekly file reduced to about 8K songs, with artist names standardized and collaborations identified (band names that contain separators were protected)
 - Showed the feature table color-coded by source: **Spotify**, **OpenAI** and **Genius**
 - Presented first results for sample data (before the OpenAI API error was fixed): how long songs stay on the chart, how lyric themes shift across eras, simple regressions (for example tempo), and the effect of collaborations and major labels
 - Listed next steps
